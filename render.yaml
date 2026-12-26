@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: ai-trader-signals
+    runtime: python
+    plan: free
+    rootDir: AI-Trader
+    buildCommand: pip install -r signal_service/requirements.txt
+    startCommand: uvicorn signal_service.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/status
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DERIV_APP_ID
+        value: "1089"
+      - key: SIGNAL_DB_PATH
+        value: /tmp/ai-trader-signals.sqlite3

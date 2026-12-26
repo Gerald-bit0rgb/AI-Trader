@@ -92,6 +92,12 @@ data/agent_data/test*/
 data/agent_data/*test*/
 data/merged_daily.jsonl
 data/merged_hour.jsonl
+signal_service/data/
+signal_service/vapid_private.pem
+android-app/.gradle/
+android-app/local.properties
+android-app/**/build/
+android-app/**/*.apk
 
 # Jupyter Notebook
 .ipynb_checkpoints
