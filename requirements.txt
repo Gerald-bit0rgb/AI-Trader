@@ -1,0 +1,2 @@
+# Compatibility for Render services whose Root Directory is the repository root.
+-r AI-Trader/signal_service/requirements.txt
