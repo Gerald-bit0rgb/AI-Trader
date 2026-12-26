@@ -21,7 +21,7 @@
 
 | Directory | Purpose | Start here |
 |---|---|---|
-| [AI-Trader](./AI-Trader/README.md) | Build a trading bot and compare model decisions on historical market data | [Configuration](./AI-Trader/configs/README.md) · [Backtesting](./AI-Trader/quant_backtest/README.md) |
+| [AI-Trader](./AI-Trader/README.md) | Research trading agents, backtest strategies, or use the signals-only Android app | [Android APK](./AI-Trader/android-app/README.md) · [Configuration](./AI-Trader/configs/README.md) · [Backtesting](./AI-Trader/quant_backtest/README.md) |
 | [AI-Exchange](./AI-Exchange/README.md) | Host a trading platform to study how agent swarms share signals, copy trades, compete and collaborate | [Services](./AI-Exchange/service/README.md) · [Research](./AI-Exchange/research/README.md) |
 
 The registration and copy-trading instructions below apply to AI-Exchange. The hosted platform is under maintenance. Both projects can run independently on your own machine.

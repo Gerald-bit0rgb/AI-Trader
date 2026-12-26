@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <style>
+    html,body,#chart{height:100%;width:100%;margin:0;background:#101725;overflow:hidden}
+  </style>
+  <script src="https://unpkg.com/lightweight-charts@4.2.2/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+<div id="chart"></div>
+<script>
+  const node=document.getElementById('chart')
+  const chart=LightweightCharts.createChart(node,{
+    width:node.clientWidth,height:node.clientHeight,
+    layout:{background:{color:'#101725'},textColor:'#929fb2'},
+    grid:{vertLines:{color:'#1b2635'},horzLines:{color:'#1b2635'}},
+    rightPriceScale:{borderColor:'#263244'},
+    timeScale:{borderColor:'#263244',timeVisible:true},
+  })
+  const candles=chart.addCandlestickSeries({
+    upColor:'#65e0b4',downColor:'#f17987',
+    borderUpColor:'#65e0b4',borderDownColor:'#f17987',
+    wickUpColor:'#65e0b4',wickDownColor:'#f17987'
+  })
+  window.setCandles=function(values){
+    candles.setData(values)
+    chart.timeScale().fitContent()
+  }
+  new ResizeObserver(entries=>{
+    if(entries[0]) chart.applyOptions({width:entries[0].contentRect.width,height:entries[0].contentRect.height})
+  }).observe(node)
+</script>
+</body>
+</html>
